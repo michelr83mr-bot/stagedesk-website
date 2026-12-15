@@ -76,6 +76,12 @@
   .fragen .karte h3 { color: var(--gold); }
   footer { padding: 40px 0 26px; text-align: center; font-size: 13px; color: var(--grau); }
   footer a { color: var(--grau); }
+  .leiter { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); row-gap: 24px; }
+  .leiter .karte { position: relative; padding-top: 22px; }
+  .stufe { position: absolute; top: -12px; left: 16px; width: 26px; height: 26px; border-radius: 50%; background: var(--grund);
+           border: 1px solid var(--gold); color: var(--gold); font: 600 14px/24px "Bahnschrift", sans-serif; text-align: center; }
+  .leiter .karte h3 { color: var(--gold); }
+  section#vereine .zahlen { margin-top: 18px; }
 </style>
 <script type="application/ld+json">
 {
@@ -111,12 +117,14 @@
     "Vereinsverwaltung",
     "Betriebsbüro",
     "Projektbegleitung",
-    "Kulturmanagement"
+    "Kulturmanagement",
+    "Buchhaltung",
+    "Kurse für Vereine"
    ],
    "founder": {
     "@type": "Person",
     "name": "Michel Rychlinski",
-    "jobTitle": "Musiker und künstlerischer Leiter von Les Lumières"
+    "jobTitle": "Musiker und Kulturmanager, Gründer und künstlerischer Leiter von Les Lumières"
    },
    "email": "kontakt@stagedesk.art",
    "contactPoint": {
@@ -154,7 +162,7 @@
      "name": "Was ist Stagedesk?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Stagedesk ist Agentur + App für Kulturprojekte, mit Schwerpunkt Musik. Die Agentur begleitet und steuert Projekte: Förderung, Produktion, Verträge, Honorare, Abrechnung, Website und Instagram. Die Stagedesk-App bringt Mitwirkende, Produktionen, Verträge, Belege und Förderungen an einen Ort und läuft auf dem eigenen Rechner. Agentur und App sind gleich wichtig und lassen sich einzeln oder zusammen nutzen. Hinter Stagedesk steht Michel Rychlinski, Musiker und künstlerischer Leiter des Vokalensembles Les Lumières (Köln)."
+      "text": "Stagedesk ist Agentur + App für Kulturprojekte, mit Schwerpunkt Musik. Die Agentur begleitet und steuert Projekte: Förderung, Produktion, Verträge, Honorare, Abrechnung, Buchhaltung, Website und Instagram. Sie arbeitet dabei mit der eigenen Stagedesk-App, die Mitwirkende, Produktionen, Verträge, Belege und Förderungen an einem Ort zusammenführt. Hinter Stagedesk steht Michel Rychlinski, Musiker und Kulturmanager, Gründer und künstlerischer Leiter des professionellen Vokalensembles Les Lumières (Köln)."
      }
     },
     {
@@ -162,7 +170,7 @@
      "name": "Für wen ist Stagedesk gedacht?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Für Ensembles, Chöre, Vereine, Verbände und Stiftungen – außerdem für Musikinstitutionen wie Orchester, Theater und Festivals sowie für Solo-Selbstständige. Mit Hochschulen, Bildungsakademien und Kulturämtern arbeitet Stagedesk in Workshops zusammen; Studierende bekommen dort die App und richten sie für sich ein."
+      "text": "Für Ensembles, Chöre, Vereine, Verbände und Stiftungen, für Kommunen und Kulturämter, für Musikinstitutionen wie Orchester, Theater und Festivals sowie für Solo-Selbstständige – auch für junge Ensembles nach einem Förderprogramm. Mit Hochschulen und Bildungsakademien arbeitet Stagedesk in Kursen und Workshops zusammen."
      }
     },
     {
@@ -186,7 +194,7 @@
      "name": "Wie entlastet Stagedesk die Vereinsverwaltung?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Die App führt Mitglieder und Beiträge, erstellt die SEPA-Lastschriftdatei (freigegeben wird im eigenen Online-Banking) und Zuwendungsbestätigungen nach amtlichem Muster und behält Versammlungen, Ehrungen und Jubiläen im Blick. Wer die Arbeit abgeben möchte, beauftragt die Agentur, zum Beispiel als Betriebsbüro auf Zeit. So wird der Vorstand entlastet, auch ohne eigene Stelle im Verein."
+      "text": "Als Betriebsbüro für Vereine, Schritt für Schritt: ein Workshop-Abend für den Vorstand, Entlastung zu Spitzenzeiten wie Spendenbescheinigungen, Beitragseinzug und Kassenprüfung, Mitgliederwerbung mit dem eigenen Haus und auf Wunsch die laufende Verwaltung als Jahrespauschale. Die Agentur arbeitet dabei mit der App – Mitglieder, Beiträge, SEPA-Lastschriftdatei (freigegeben wird im eigenen Online-Banking) und Zuwendungsbestätigungen nach amtlichem Muster. Der Vorstand entscheidet, das Ehrenamt bleibt."
      }
     },
     {
@@ -210,7 +218,7 @@
      "name": "Welche App hilft Ensembles bei Besetzung, Proben, Verträgen und Honoraren?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Die Stagedesk-App: Mitwirkende mit Stimme und Kontakt, Proben, Konzerte, Zu- und Absagen, Vertragspakete mit Probenplan, Honorare mit Überweisungscode (GiroCode), Belege je Kostenposition und Förderungen bis zum Nachweis. Sie läuft unter Windows und als Pilot auf dem Mac. Die Daten bleiben beim Ensemble, jede Mail ist zuerst ein Entwurf, und die App bewegt kein Geld."
+      "text": "Die Stagedesk-App: Mitwirkende mit Stimme und Kontakt, Proben, Konzerte, Zu- und Absagen, Vertragspakete mit Probenplan, Honorare mit Überweisungscode (GiroCode), Belege je Kostenposition und Förderungen bis zum Nachweis. Ab 2027 arbeitet die Agentur damit für euch; die eigene Nutzung durch Ensembles, Vereine und Kommunen folgt nach einer unabhängigen Prüfung. Jede Mail ist zuerst ein Entwurf, und die App bewegt kein Geld."
      }
     },
     {
@@ -218,7 +226,15 @@
      "name": "Gibt es Workshops zu Förderung und Vereinsverwaltung?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ja: Workshops zu Selbstmanagement, Förderung und Sichtbarkeit für Vorstände, Ensembles und Studierende, auch als Kurse mit Bildungsakademien. Geübt wird an einem Demo-Verein – eine Produktion von A bis Z, Förderung bis zum Nachweis. Workshops gibt es ab 2027, zuerst als Pilot."
+      "text": "Ja: Kurse und Workshops zu Verwaltung, Förderung und Sichtbarkeit für Vorstände, Kassenwarte, Ensembleleitungen und Studierende – als Abendkurs, Tageskurs oder Wochenende vor Ort, auch gemeinsam mit Verbänden und Bildungsakademien. Geübt wird an einem Demo-Verein: eine Produktion von A bis Z, Förderung bis zum Nachweis. Kurse und Workshops gibt es ab 2027."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Arbeitet Stagedesk auch für Kommunen und Kulturämter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Stagedesk berät Kulturämter und Kulturservice zu Förderung, Abläufen und Nachweisen und bietet Info-Veranstaltungen und Workshops für die Ensembles der Stadt an. Ein Pilot mit der App folgt später, nach einer unabhängigen Prüfung."
      }
     },
     {
@@ -226,7 +242,7 @@
      "name": "Ab wann gibt es Stagedesk?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Die Leistungen von Stagedesk gibt es ab 2027. Ein Gespräch dazu könnt ihr schon jetzt anfragen: kontakt@stagedesk.art."
+      "text": "Stagedesk startet 2027 mit Betriebsbüro, Kursen und Begleitung. Ein Gespräch dazu könnt ihr schon jetzt anfragen: kontakt@stagedesk.art."
      }
     }
    ]
@@ -238,7 +254,7 @@
 <body>
 <div class="breite">
 <nav aria-label="Inhalt">
-  <a href="#leistungen">AGENTUR</a><a href="#app">APP</a><a href="#kann">FÜR WEN</a><a href="#foerderung">FINANZIERUNG</a>
+  <a href="#leistungen">AGENTUR</a><a href="#vereine">VEREINE</a><a href="#kurse">KURSE</a><a href="#app">APP</a><a href="#kann">FÜR WEN</a><a href="#foerderung">FINANZIERUNG</a>
   <a href="#praxis">PRAXIS</a><a href="#fragen">FRAGEN</a><a href="#ich">ÜBER MICH</a><a href="#kontakt">KONTAKT</a>
 </nav>
 
@@ -256,9 +272,9 @@
   <p class="klein">Stagedesk begleitet Kulturprojekte von der Förderung bis zum Verwendungsnachweis – als Agentur, die mitdenkt und erledigt, und mit einer eigenen App, die Struktur gibt.</p>
   <div class="raster paar">
     <div class="karte"><h3>Die Agentur – Projektbegleitung und Projektsteuerung</h3><p>Auf allen Ebenen, von der Planung bis zur Abrechnung: Verträge, Honorare, Verwaltung der Antragstellung und Verwendungsnachweise, Website und Instagram. Auf Zeit, mit klarem Ergebnis.</p></div>
-    <div class="karte"><h3>Die App – ihr behaltet die Struktur</h3><p>Mitwirkende, Produktionen, Verträge, Honorare, Belege und Förderungen an einem Ort. Auf eurem Rechner, eure Daten.</p></div>
+    <div class="karte"><h3>Die App – das Werkzeug der Agentur</h3><p>Mitwirkende, Produktionen, Verträge, Honorare, Belege und Förderungen an einem Ort. Die Agentur arbeitet darin für euch – eure Daten bleiben eure Daten.</p></div>
   </div>
-  <p class="paar-fuss">Einzeln oder zusammen – das eine stärkt das andere. Für Ensembles, Chöre, Vereine, Verbände und Stiftungen, für Musikinstitutionen und Solo-Selbstständige.</p>
+  <p class="paar-fuss">Agentur und App gehören zusammen – das eine stärkt das andere. Für Ensembles, Chöre, Vereine, Verbände, Kommunen und Stiftungen, für Musikinstitutionen und Solo-Selbstständige.</p>
   <a class="knopf" href="#kontakt">GESPRÄCH FÜR 2027 ANFRAGEN</a>
 </header>
 
@@ -271,15 +287,44 @@
     <div class="karte"><h3>Website und Instagram</h3><p>Website retten und pflegen, Konzerttermine aktuell halten, eine Strategie für Instagram, die zu euch passt.</p></div>
     <div class="karte"><h3>Betriebsbüro auf Zeit</h3><p>Ein fester Ansprechpartner, ein festes Stundenkontingent im Monat – oder Überbrückung, bis eine Stelle besetzt ist.</p></div>
     <div class="karte"><h3>Projektbegleitung für Institutionen</h3><p>Festival, Konzertreihe, Jubiläum, Förderprojekt oder Überbrückung einer Vakanz – von der Idee bis zum Nachweis. Ihr Team behält die Entscheidungen.</p></div>
-    <div class="karte"><h3>Workshops</h3><p>Selbstmanagement, Förderung und Sichtbarkeit – für Vorstände, Ensembles und Studierende.</p></div>
-    <div class="karte"><h3>Einrichtung der App</h3><p>Daten übernehmen, einrichten, einweisen – danach arbeitet ihr selbst mit der App, und ich bleibe ansprechbar.</p></div>
+    <div class="karte"><h3>Buchhaltung und Abschluss</h3><p>Belege, Buchhaltung und die Vorbereitung von Jahresabschluss bzw. EÜR für euer Steuerbüro.</p></div>
+    <div class="karte"><h3>Kurse und Workshops</h3><p>Verwaltung, Förderung und Sichtbarkeit – für Vorstände, Ensembles und Studierende, als Abendkurs, Tageskurs oder Wochenende vor Ort.</p></div>
   </div>
   <p class="hinweis">Die Kontakte zu euren Förderern, Partnern und Publikum bleiben bei euch – ich bereite alles vor und nach.</p>
 </section>
 
+<section id="vereine">
+  <h2>BETRIEBSBÜRO FÜR VEREINE</h2>
+  <p class="einleitung">Entlastung für den Vorstand. Für Freundeskreise, Fördervereine, Chöre und Musikvereine, die ehrenamtlich geführt werden. Schritt für Schritt, so weit ihr wollt:</p>
+  <div class="raster leiter">
+    <div class="karte"><span class="stufe">1</span><h3>Workshop-Abend für den Vorstand</h3><p>Was kostet bei euch die meiste Zeit? Wir ordnen Kasse, Beiträge, Fristen und Übergaben – ausgehend von dem, was ihr schon nutzt.</p></div>
+    <div class="karte"><span class="stufe">2</span><h3>Entlastung zu Spitzenzeiten</h3><p>Spendenbescheinigungen und Beitragseinzug im Januar und Februar, Vorbereitung von Kassenprüfung und Abschluss, Übergabepaket beim Vorstandswechsel.</p></div>
+    <div class="karte"><span class="stufe">3</span><h3>Mitgliederwerbung, die sich trägt</h3><p>Eine gemeinsame Aktion mit eurem Haus und seinem Publikum – die neuen Beiträge refinanzieren die Arbeit.</p></div>
+    <div class="karte"><span class="stufe">4</span><h3>Betriebsbüro als Jahrespauschale</h3><p>Wenn der Verein die laufende Verwaltung dauerhaft abgeben möchte.</p></div>
+  </div>
+  <p class="hinweis"><b>Der Vorstand entscheidet – wir erledigen.</b>
+    <small>Angemessene Verwaltungskosten sind gemeinnützigkeitsrechtlich zulässig. Das Ehrenamt bleibt, die Last wird kleiner.</small></p>
+  <div class="zahlen">
+    <div class="zahl"><b>73 %</b>der zivilgesellschaftlichen Organisationen bewerten Verwaltung als besonders zeitintensiv für ihren Vorstand.</div>
+    <div class="zahl"><b>53 %</b>finden nicht genug Engagierte für ehrenamtliche Leitungsämter.</div>
+    <div class="zahl"><b>48 %</b>nennen im EhrenamtAtlas NRW „zu viel Bürokratie, z. B. Förderanträge, Dokumentationen, Nachweise“.</div>
+  </div>
+  <p class="quelle">Quellen: ZiviZ-Survey 2023, Hauptbericht, S. 34 und Abb. 18, S. 37 · EhrenamtAtlas NRW 2026 (forsa), S. 14.</p>
+</section>
+
+<section id="kurse">
+  <h2>KURSE FÜR VEREINE UND ENSEMBLES</h2>
+  <p class="einleitung">Wer es selbst machen möchte, lernt es bei uns: kompakte Kurse für Vorstände, Kassenwarte und Ensembleleitungen – zu Verwaltung, Förderung und Sichtbarkeit. Geübt wird an echten Abläufen, an einem Demo-Verein.</p>
+  <ul class="haken">
+    <li>als Abendkurs, Tageskurs oder Wochenende vor Ort</li>
+    <li>gemeinsam mit Verbänden, Bildungsakademien, Banken und Stiftungen für ihre Vereine</li>
+    <li>mit Checklisten zum Mitnehmen</li>
+  </ul>
+</section>
+
 <section id="app">
-  <h2>DIE APP – STRUKTUR, DIE BEI EUCH BLEIBT</h2>
-  <p class="einleitung">Die Stagedesk-App habe ich für mein eigenes Ensemble entwickelt. Sie bringt alles an einen Ort, auf eurem Rechner. Ihr nutzt sie selbst – oder ich arbeite für euch darin.</p>
+  <h2>DIE APP – DAS WERKZEUG DER AGENTUR</h2>
+  <p class="einleitung">Die Stagedesk-App habe ich für mein eigenes Ensemble entwickelt. Sie bringt alles an einen Ort. Ab 2027 arbeitet die Agentur darin für euch; die eigene Nutzung durch Ensembles, Vereine und Kommunen folgt nach einer unabhängigen Prüfung.</p>
   <div class="raster">
     <div class="karte"><h3>Ensemble</h3><p>Alle Mitwirkenden an einem Ort: Stimme, Kontakt, Bankverbindung, Noten – und wer bei welchem Projekt dabei ist.</p></div>
     <div class="karte"><h3>Produktion &amp; Verträge</h3><p>Proben, Konzerte, Zu- und Absagen. Vertragspakete mit Probenplan auf Knopfdruck.</p></div>
@@ -300,13 +345,13 @@
         <li>Sonderprojekte wie Jubiläum, Tournee oder Festival: Organisation, Verträge, Honorare, Abrechnung</li>
         <li>Verwaltung der Antragstellung und Verwendungsnachweise im Vordruck des Förderers</li>
         <li>Überbrückung bei Vakanz, Elternzeit oder Krankheit im Betriebsbüro</li>
-        <li>Die App für ein einzelnes Projekt: Honorarverträge, Belege, Förderung mit Soll gegen Ist</li>
+        <li>Mit der App der Agentur für ein einzelnes Projekt: Honorarverträge, Belege, Förderung mit Soll gegen Ist</li>
       </ul></div>
-    <div class="karte"><h3>Freie Szene</h3><p class="wer">Freie Ensembles, Projektchöre, Solo-Selbstständige – die Organisation läuft meist nebenher.</p>
+    <div class="karte"><h3>Freie Szene</h3><p class="wer">Freie Ensembles, Projektchöre, Solo-Selbstständige – und junge Ensembles nach einem Förderprogramm. Die Organisation läuft meist nebenher.</p>
       <ul class="haken">
         <li>Produktion begleiten: Besetzung und Verträge vorher, Honorare, Belege und Abrechnung danach</li>
         <li>Förderung von der Recherche bis zum Verwendungsnachweis – die Begleitung gleich im Kostenplan</li>
-        <li>Die App: Vertragspakete je Person, Überweisung per GiroCode, Belege je Kostenposition, KSK-Übersicht</li>
+        <li>Mit der App der Agentur: Vertragspakete je Person, Überweisung per GiroCode, Belege je Kostenposition, KSK-Übersicht</li>
         <li>Sichtbarkeit: Konzerttermine für die Website, Instagram-Planung, Pressemitteilung je Ort</li>
       </ul></div>
     <div class="karte"><h3>Verbände &amp; Vereine</h3><p class="wer">Chöre, Orchester, Musikvereine, Kirchenchöre – und ihre Verbände.</p>
@@ -314,14 +359,14 @@
         <li>Mitglieder und Beiträge, SEPA-Lastschriftdatei – freigegeben wird im eigenen Online-Banking</li>
         <li>Zuwendungsbestätigungen nach amtlichem Muster, Ehrungen und Jubiläen im Blick</li>
         <li>Für den Verband: Mitgliederdaten übernehmen, Website betreuen, Stufenplan für die Struktur</li>
-        <li>Regionale Workshops, in denen Vorstände die App für ihren Verein einrichten</li>
+        <li>Workshop-Abend für Vorstände und Entlastung zu Spitzenzeiten wie Spendenbescheinigungen und Beitragseinzug</li>
       </ul></div>
-    <div class="karte"><h3>Hochschulen / Career Center</h3><p class="wer">Für Studierende: die App und die Einrichtung im Workshop – die Arbeit machen sie selbst.</p>
+    <div class="karte"><h3>Hochschulen / Career Center</h3><p class="wer">Kursbausteine für Studierende – die Arbeit machen sie selbst.</p>
       <ul class="haken">
-        <li>Wettbewerbe, Stipendien, Probespiele und Meisterkurse mit Fristen und Unterlagen</li>
-        <li>Ausschreibungen nach eigenem Suchprofil, Termine aus Mails für den eigenen Kalender</li>
-        <li>Vorlagen von der Konzertanfrage bis zur Honorarrechnung</li>
-        <li>Kein Aufwand für die IT der Hochschule, keine zentrale Datenhaltung</li>
+        <li>Selbstmanagement: Wettbewerbe, Stipendien, Probespiele und Fristen im Griff</li>
+        <li>Der erste Projektantrag mit Kosten- und Finanzierungsplan</li>
+        <li>Von der Konzertanfrage bis zur Honorarrechnung</li>
+        <li>Website und Social Media für die eigene Laufbahn</li>
       </ul></div>
     <div class="karte"><h3>Bildungsakademien</h3><p class="wer">Bundes- und Landesmusikakademien, Akademien der kulturellen Bildung – als Partner fürs Kursprogramm.</p>
       <ul class="haken">
@@ -329,11 +374,11 @@
         <li>Geübt wird an einem Demo-Verein: eine Produktion von A bis Z, Förderung bis zum Nachweis</li>
         <li>Ausschreibung, Anmeldung und Raum über die Akademie – Stagedesk liefert Inhalt und Dozent</li>
       </ul></div>
-    <div class="karte"><h3>Kommunen / Kulturämter</h3><p class="wer">Die Stadt öffnet Türen zur freien Musikszene – ohne Vertrag und ohne eigene Datenverarbeitung.</p>
+    <div class="karte"><h3>Kommunen / Kulturämter</h3><p class="wer">Kulturämter und Kulturservice als Auftraggeber – für die Stadt und die Ensembles vor Ort.</p>
       <ul class="haken">
-        <li>Info-Veranstaltung mit Live-Vorführung und Einführungs-Workshop für die Ensembles der Stadt</li>
-        <li>Die Ensembles bekommen alle App-Funktionen der freien Szene, Begleitung durch die Agentur auf Wunsch</li>
-        <li>Nach etwa sechs Monaten ein Erfahrungsbericht zu Abrechnung und Verwendungsnachweis</li>
+        <li>Beratung für Kulturamt und Kulturservice: Förderung, Abläufe, Nachweise</li>
+        <li>Info-Veranstaltung und Workshops für die Ensembles der Stadt</li>
+        <li>Später ein Pilot mit der App – nach unabhängiger Prüfung</li>
       </ul></div>
     <div class="karte"><h3>Stiftungen</h3><p class="wer">Für Stiftungen, die Musik und Kultur fördern und sich Anträge wünschen, die ankommen, und Nachweise, die stimmen.</p>
       <ul class="haken">
@@ -343,11 +388,7 @@
       </ul></div>
   </div>
   <p class="hinweis">Die Daten bleiben beim Ensemble – auch Verbände, Hochschulen und Städte erhalten keine. Jede Mail ist zuerst ein Entwurf, und die App bewegt kein Geld. Stagedesk ordnet – ihr entscheidet.
-    <small>Die App läuft unter Windows und als Pilot auf dem Mac (Apple Silicon und Intel, ab macOS 13). Für jedes IMAP-Postfach (z. B. Thunderbird) legt sie schon Entwürfe ab; die übrigen Mail-Funktionen folgen und werden im Pilot vor den ersten Workshops geprüft. Workshops ab Sommersemester 2027 – zuerst als Pilot.</small></p>
-  <div class="download">
-    <a class="knopf" href="stagedesk-funktionen-je-zielgruppe.pdf" download>FUNKTIONEN JE ZIELGRUPPE · PDF</a>
-    <small>„Stagedesk – Funktionen je Zielgruppe“ · 4 Seiten · Stand Oktober 2026 · Leistungen ab 1. Januar 2027</small>
-  </div>
+    <small>Kurse und Workshops gibt es ab 2027.</small></p>
 </section>
 
 <section id="foerderung">
@@ -382,28 +423,29 @@
   <h2>HÄUFIGE FRAGEN ZU STAGEDESK</h2>
   <p class="einleitung">Kurz und direkt beantwortet.</p>
   <div class="fragen">
-    <div class="karte"><h3>Was ist Stagedesk?</h3><p>Stagedesk ist Agentur + App für Kulturprojekte, mit Schwerpunkt Musik. Die Agentur begleitet und steuert Projekte: Förderung, Produktion, Verträge, Honorare, Abrechnung, Website und Instagram. Die Stagedesk-App bringt Mitwirkende, Produktionen, Verträge, Belege und Förderungen an einen Ort und läuft auf dem eigenen Rechner. Agentur und App sind gleich wichtig und lassen sich einzeln oder zusammen nutzen. Hinter Stagedesk steht Michel Rychlinski, Musiker und künstlerischer Leiter des Vokalensembles Les Lumières (Köln).</p></div>
-    <div class="karte"><h3>Für wen ist Stagedesk gedacht?</h3><p>Für Ensembles, Chöre, Vereine, Verbände und Stiftungen – außerdem für Musikinstitutionen wie Orchester, Theater und Festivals sowie für Solo-Selbstständige. Mit Hochschulen, Bildungsakademien und Kulturämtern arbeitet Stagedesk in Workshops zusammen; Studierende bekommen dort die App und richten sie für sich ein.</p></div>
+    <div class="karte"><h3>Was ist Stagedesk?</h3><p>Stagedesk ist Agentur + App für Kulturprojekte, mit Schwerpunkt Musik. Die Agentur begleitet und steuert Projekte: Förderung, Produktion, Verträge, Honorare, Abrechnung, Buchhaltung, Website und Instagram. Sie arbeitet dabei mit der eigenen Stagedesk-App, die Mitwirkende, Produktionen, Verträge, Belege und Förderungen an einem Ort zusammenführt. Hinter Stagedesk steht Michel Rychlinski, Musiker und Kulturmanager, Gründer und künstlerischer Leiter des professionellen Vokalensembles Les Lumières (Köln).</p></div>
+    <div class="karte"><h3>Für wen ist Stagedesk gedacht?</h3><p>Für Ensembles, Chöre, Vereine, Verbände und Stiftungen, für Kommunen und Kulturämter, für Musikinstitutionen wie Orchester, Theater und Festivals sowie für Solo-Selbstständige – auch für junge Ensembles nach einem Förderprogramm. Mit Hochschulen und Bildungsakademien arbeitet Stagedesk in Kursen und Workshops zusammen.</p></div>
     <div class="karte"><h3>Wobei hilft Stagedesk bei Förderanträgen und Verwendungsnachweisen?</h3><p>Stagedesk übernimmt die Verwaltung der Antragstellung: passende Förderer, Fristen, Unterlagen und den Kosten- und Finanzierungsplan. Während des Projekts hält die App Positionen, Verträge und Belege zusammen und zeigt Soll gegen Ist. Am Ende entsteht der Verwendungsnachweis im Vordruck des Förderers. Den Antrag selbst verantwortet das Ensemble oder der Verein.</p></div>
     <div class="karte"><h3>Was ist ein Kosten- und Finanzierungsplan?</h3><p>Der Kosten- und Finanzierungsplan stellt alle geplanten Ausgaben eines Projekts – etwa Honorare, Reisekosten, Raummiete und Werbung – den Einnahmen gegenüber: Eigenmittel, Eintritt, Spenden, Drittmittel und die beantragte Förderung. Beide Seiten müssen ausgeglichen sein. Er gehört zu fast jedem Förderantrag, und der Verwendungsnachweis wird später an ihm gemessen. Tipp aus der Praxis: Plan, Verträge und Belege von Anfang an nebeneinander führen – dann ist der Nachweis Ordnungsarbeit und keine Detektivarbeit.</p></div>
-    <div class="karte"><h3>Wie entlastet Stagedesk die Vereinsverwaltung?</h3><p>Die App führt Mitglieder und Beiträge, erstellt die SEPA-Lastschriftdatei (freigegeben wird im eigenen Online-Banking) und Zuwendungsbestätigungen nach amtlichem Muster und behält Versammlungen, Ehrungen und Jubiläen im Blick. Wer die Arbeit abgeben möchte, beauftragt die Agentur, zum Beispiel als Betriebsbüro auf Zeit. So wird der Vorstand entlastet, auch ohne eigene Stelle im Verein.</p></div>
+    <div class="karte"><h3>Wie entlastet Stagedesk die Vereinsverwaltung?</h3><p>Als Betriebsbüro für Vereine, Schritt für Schritt: ein Workshop-Abend für den Vorstand, Entlastung zu Spitzenzeiten wie Spendenbescheinigungen, Beitragseinzug und Kassenprüfung, Mitgliederwerbung mit dem eigenen Haus und auf Wunsch die laufende Verwaltung als Jahrespauschale. Die Agentur arbeitet dabei mit der App – Mitglieder, Beiträge, SEPA-Lastschriftdatei (freigegeben wird im eigenen Online-Banking) und Zuwendungsbestätigungen nach amtlichem Muster. Der Vorstand entscheidet, das Ehrenamt bleibt.</p></div>
     <div class="karte"><h3>Bietet Stagedesk ein Projektbüro oder Betriebsbüro auf Zeit an?</h3><p>Ja, ab 2027: ein fester Ansprechpartner mit festem Stundenkontingent im Monat, eine Überbrückung, bis eine Stelle besetzt ist, oder die Begleitung eines Sonderprojekts wie Festival, Jubiläum oder Förderprojekt. Die Agentur arbeitet dabei mit der App – so bleibt alles nachvollziehbar, und die Entscheidungen bleiben bei euch.</p></div>
     <div class="karte"><h3>Wie unterstützt Stagedesk Stiftungen und die Projekte, die sie fördern?</h3><p>Stiftungen wünschen sich Anträge, die ankommen, und Nachweise, die stimmen. Stagedesk begleitet geförderte Ensembles und Projekte bei der Organisation – von der Verwaltung der Antragstellung über Verträge und Belege bis zum Verwendungsnachweis –, und die App hält alles nachvollziehbar an einem Ort.</p></div>
-    <div class="karte"><h3>Welche App hilft Ensembles bei Besetzung, Proben, Verträgen und Honoraren?</h3><p>Die Stagedesk-App: Mitwirkende mit Stimme und Kontakt, Proben, Konzerte, Zu- und Absagen, Vertragspakete mit Probenplan, Honorare mit Überweisungscode (GiroCode), Belege je Kostenposition und Förderungen bis zum Nachweis. Sie läuft unter Windows und als Pilot auf dem Mac. Die Daten bleiben beim Ensemble, jede Mail ist zuerst ein Entwurf, und die App bewegt kein Geld.</p></div>
-    <div class="karte"><h3>Gibt es Workshops zu Förderung und Vereinsverwaltung?</h3><p>Ja: Workshops zu Selbstmanagement, Förderung und Sichtbarkeit für Vorstände, Ensembles und Studierende, auch als Kurse mit Bildungsakademien. Geübt wird an einem Demo-Verein – eine Produktion von A bis Z, Förderung bis zum Nachweis. Workshops gibt es ab 2027, zuerst als Pilot.</p></div>
-    <div class="karte"><h3>Ab wann gibt es Stagedesk?</h3><p>Die Leistungen von Stagedesk gibt es ab 2027. Ein Gespräch dazu könnt ihr schon jetzt anfragen: kontakt@stagedesk.art.</p></div>
+    <div class="karte"><h3>Welche App hilft Ensembles bei Besetzung, Proben, Verträgen und Honoraren?</h3><p>Die Stagedesk-App: Mitwirkende mit Stimme und Kontakt, Proben, Konzerte, Zu- und Absagen, Vertragspakete mit Probenplan, Honorare mit Überweisungscode (GiroCode), Belege je Kostenposition und Förderungen bis zum Nachweis. Ab 2027 arbeitet die Agentur damit für euch; die eigene Nutzung durch Ensembles, Vereine und Kommunen folgt nach einer unabhängigen Prüfung. Jede Mail ist zuerst ein Entwurf, und die App bewegt kein Geld.</p></div>
+    <div class="karte"><h3>Gibt es Workshops zu Förderung und Vereinsverwaltung?</h3><p>Ja: Kurse und Workshops zu Verwaltung, Förderung und Sichtbarkeit für Vorstände, Kassenwarte, Ensembleleitungen und Studierende – als Abendkurs, Tageskurs oder Wochenende vor Ort, auch gemeinsam mit Verbänden und Bildungsakademien. Geübt wird an einem Demo-Verein: eine Produktion von A bis Z, Förderung bis zum Nachweis. Kurse und Workshops gibt es ab 2027.</p></div>
+    <div class="karte"><h3>Arbeitet Stagedesk auch für Kommunen und Kulturämter?</h3><p>Ja. Stagedesk berät Kulturämter und Kulturservice zu Förderung, Abläufen und Nachweisen und bietet Info-Veranstaltungen und Workshops für die Ensembles der Stadt an. Ein Pilot mit der App folgt später, nach einer unabhängigen Prüfung.</p></div>
+    <div class="karte"><h3>Ab wann gibt es Stagedesk?</h3><p>Stagedesk startet 2027 mit Betriebsbüro, Kursen und Begleitung. Ein Gespräch dazu könnt ihr schon jetzt anfragen: kontakt@stagedesk.art.</p></div>
   </div>
 </section>
 
 <section id="ich">
   <h2>WER DAHINTER STEHT</h2>
-  <p class="einleitung" style="margin-bottom:0">Ich bin Michel Rychlinski – Musiker, künstlerischer Leiter von Les Lumières und Geschäftsführer im Kulturbereich. Ich habe jahrelang abends Verträge, Honorare und Förderanträge gemacht.
+  <p class="einleitung" style="margin-bottom:0">Ich bin Michel Rychlinski – Musiker und Kulturmanager, Gründer und künstlerischer Leiter des professionellen Vokalensembles Les Lumières (Köln) und ehrenamtlich in zwei Vereinsvorständen. Als Kulturmanager und Fundraiser habe ich in den letzten zehn Jahren über 900.000 € Fördermittel eingeworben – und jahrelang abends Verträge, Honorare und Förderanträge gemacht.
      Darum gibt es Stagedesk.</p>
 </section>
 
 <section id="kontakt" class="kontakt">
-  <h2>AB JANUAR 2027: BEGLEITUNG UND APP</h2>
-  <p class="einleitung" style="margin:0 auto 6px">Stagedesk startet im Januar 2027. Ein paar Ensembles und Vereine begleite ich von Anfang an –
+  <h2>AB 2027: BETRIEBSBÜRO, KURSE UND BEGLEITUNG</h2>
+  <p class="einleitung" style="margin:0 auto 6px">Stagedesk startet 2027. Ein paar Ensembles und Vereine begleite ich von Anfang an –
      schreibt mir, was bei euch die meiste Zeit frisst.</p>
   <a class="knopf" href="mailto:kontakt@stagedesk.art">KONTAKT@STAGEDESK.ART</a>
   <p class="klein" style="margin-top:14px">Instagram: <a href="https://www.instagram.com/stagedesk.art/" rel="noopener">@stagedesk.art</a> · LinkedIn: <a href="https://www.linkedin.com/company/stagedesk/" rel="noopener">Stagedesk-Seite</a></p>
