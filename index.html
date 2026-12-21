@@ -82,6 +82,14 @@
            border: 1px solid var(--gold); color: var(--gold); font: 600 14px/24px "Bahnschrift", sans-serif; text-align: center; }
   .leiter .karte h3 { color: var(--gold); }
   section#vereine .zahlen { margin-top: 18px; }
+  .film { margin: 22px 0 0; }
+  .film h3 { margin: 0 0 6px; font-size: 19px; font-weight: 600; color: var(--gold); letter-spacing: .03em; }
+  .film p { margin: 0 0 14px; max-width: 720px; }
+  .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000;
+                border: 1px solid var(--linie); border-radius: 14px; }
+  .film figcaption { color: var(--grau); font-size: 13px; margin-top: 8px; }
+  .film details { margin-top: 10px; font-size: 15px; } .film summary { color: var(--cyan); cursor: pointer; }
+  .film ol { margin: 10px 0 0; padding-left: 22px; }
 </style>
 <script type="application/ld+json">
 {
@@ -332,6 +340,23 @@
     <div class="karte"><h3>Verein</h3><p>Mitglieder, Beiträge, Versammlungen, Zuwendungsbestätigungen, Ehrungen und Jubiläen.</p></div>
     <div class="karte"><h3>Öffentlichkeitsarbeit</h3><p>Konzerttermine für Website und Presse, Instagram-Planung, Logos und Kurzbiografien.</p></div>
   </div>
+  <figure class="film">
+    <h3>Im Film: Vom Bescheid bis zum Verwendungsnachweis</h3>
+    <p>Die Druckerei berechnet 700 € statt 500 €. Was heißt das für die Förderung? Ein Beispielprojekt in 76 Sekunden, ohne Ton.</p>
+    <video src="film-bescheid-verwendungsnachweis.mp4" controls playsinline preload="none" width="1920" height="1080" poster="film-bescheid-verwendungsnachweis.jpg"
+           aria-label="Film ohne Ton: Vom Bescheid bis zum Verwendungsnachweis. Der Inhalt steht darunter als Text.">
+      <a href="film-bescheid-verwendungsnachweis.mp4">Film herunterladen (MP4, 6,3 MB)</a>
+    </video>
+    <figcaption>Verein, Förderung und Beträge sind erfunden. Welche Abweichung erlaubt ist, steht im jeweiligen Bescheid.</figcaption>
+    <details><summary>Der Film als Text</summary>
+      <ol>
+        <li>Der Bescheid ist da. Das Soll laut Bescheid wird festgeschrieben und ändert sich nur noch mit Grund.</li>
+        <li>Die Rechnung der Druckerei kommt: 700 €. Sie zählt gleich zur richtigen Position im Finanzierungsplan.</li>
+        <li>Vereinbart waren 500 €. Die App weist darauf hin: vor dem Bezahlen klären.</li>
+        <li>Der Bescheid im Beispiel erlaubt 20 % Abweichung je Position. Der Druck liegt 40 % darüber, das braucht einen Änderungsantrag. Der Verein stellt ihn rechtzeitig, und er wird bewilligt.</li>
+        <li>Am Projektende entstehen die Belegliste und die Übersicht mit Soll laut Antrag, Soll nach Änderungsantrag und Ist.</li>
+      </ol></details>
+  </figure>
   <p class="hinweis">Die Daten bleiben beim Ensemble. Stagedesk ordnet – ihr entscheidet.
     <small>Die KI ist für die Struktur da – Musik, Texte und Ideen bleiben bei den Menschen.</small></p>
 </section>
